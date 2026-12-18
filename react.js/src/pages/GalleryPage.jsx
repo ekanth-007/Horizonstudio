@@ -18,7 +18,7 @@ export default function GalleryPage() {
       />
       <Suspense
         fallback={
-          <div style={{ padding: "4rem", textAlign: "center", background: "#58554b", color: "#C9A84C" }}>
+          <div style={{ padding: "4rem", textAlign: "center", background: "#ffffff", color: "#58554b" }}>
             Loading gallery…
           </div>
         }

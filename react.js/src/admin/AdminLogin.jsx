@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { api } from "../api.js";
+import logoLight from "../assets/logo-light.png";
+import loginBg from "../assets/Blueprints and Hard Hat at Sunset.png";
 
 export default function AdminLogin({ onLogin, onBack }) {
   const [creds, setCreds] = useState({ username: "", password: "" });
@@ -52,11 +54,16 @@ export default function AdminLogin({ onLogin, onBack }) {
   };
 
   return (
-    <div className="admin-login">
+    <div
+      className="admin-login"
+      style={{
+        backgroundImage: `url("${loginBg}")`,
+      }}
+    >
       <div className="login-box">
         <div className="login-logo" style={{ textAlign: "center", marginBottom: "1.25rem" }}>
           <img
-            src="/logo-light.png"
+            src={logoLight}
             alt="HorizonStudio"
             style={{
               height: "60px",

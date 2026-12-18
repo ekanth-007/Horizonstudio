@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { NavLink, Link, useLocation } from "react-router-dom";
+import logoLight from "../assets/logo-light.png";
 
 const NAV = [
   { to: "/", label: "Home", end: true },
@@ -42,7 +43,7 @@ export default function Navbar() {
       <div className="navbar-container">
         <Link to="/" className="navbar-brand-wrap" onClick={() => setMenuOpen(false)} aria-label="HorizonStudio Home">
           <img
-            src="/logo-light.png"
+            src={logoLight}
             alt="HorizonStudio"
             className="navbar-brand-logo"
           />

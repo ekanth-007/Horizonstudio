@@ -1,3 +1,5 @@
+import logoTransparent from "../assets/logo-transparent.png";
+
 const NAV_ITEMS = [
   { key: "dashboard", icon: "📊", label: "Dashboard" },
   { key: "projects", icon: "🏗️", label: "Manage Projects" },
@@ -27,7 +29,7 @@ export default function AdminSidebar({
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start" }}>
           <div>
             <img
-              src="/logo-light.png"
+              src={logoTransparent}
               alt="HorizonStudio"
               style={{
                 height: "38px",

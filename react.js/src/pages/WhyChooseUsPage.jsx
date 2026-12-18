@@ -5,12 +5,12 @@ import { Link } from "react-router-dom";
 const WARM_IVORY = "#FAF9F6";
 const SOFT_CREAM = "#F6F1E8";
 const CHAMPAGNE_GOLD = "#D4AF37";
-const SOFT_TEAL = "#A9C5C5";
+const SOFT_TEAL = "#EFBF04";
 const SOFT_TEAL_DARK = "#7fa1a1";
 const DARK_SLATE = "#58554b";
 const DARK_SURFACE = "#46433b";
 const DARK_CARD = "#3c3a33";
-const TEXT_DARK = "#161a19";
+const TEXT_DARK = "#EFBF04";
 const TEXT_MUTED = "#525e5b";
 
 // Architectural Photography
@@ -181,8 +181,7 @@ const styles = `
 .wcu-hero-overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at center, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.65) 85%),
-              linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.75) 100%);
+  background: transparent;
   z-index: 1;
 }
 .wcu-hero-content {
@@ -217,6 +216,7 @@ const styles = `
   line-height: 1.18;
   color: #ffffff;
   margin-bottom: 1.5rem;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.55);
 }
 .wcu-hero-title em {
   font-style: italic;
@@ -228,10 +228,11 @@ const styles = `
 .wcu-hero-intro {
   font-size: 1.08rem;
   line-height: 1.85;
-  color: rgba(250, 249, 246, 0.88);
+  color: rgba(250, 249, 246, 0.95);
   max-width: 780px;
   margin: 0 auto 2.75rem;
   font-weight: 300;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.6);
 }
 .wcu-hero-ctas {
   display: flex;
@@ -387,7 +388,7 @@ const styles = `
   position: absolute;
   top: 1rem;
   left: 1rem;
-  background: rgba(13, 16, 15, 0.88);
+  background:#ffffff;
   color: ${SOFT_TEAL};
   font-size: 0.68rem;
   letter-spacing: 2px;
@@ -502,7 +503,7 @@ const styles = `
 .wcu-feat-card h4 {
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.2rem;
-  color: #ffffff;
+  color: #EFBF04;
   font-weight: 500;
   line-height: 1.35;
   margin-bottom: 0.85rem;
@@ -571,7 +572,7 @@ const styles = `
   font-weight: 500;
   line-height: 1.2;
   margin-bottom: 1.35rem;
-  color: #ffffff;
+  color: #EFBF04;
 }
 .wcu-cta-desc {
   font-size: 1.08rem;

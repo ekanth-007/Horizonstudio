@@ -45,14 +45,14 @@ const styles = `
   margin-top: 0.35rem;
 }
 .page-hero-title em { font-style: italic; color: ${GOLD}; }
-.page-hero--slate .page-hero-title em { color: #b8c8d8; }
+.page-hero--slate .page-hero-title em { color: #EFBF04; }
 .page-hero--earth .page-hero-title em { color: #d4a574; }
 .page-hero-sub {
   max-width: 36rem;
   margin-top: 1.25rem;
   font-size: 0.95rem;
   line-height: 1.75;
-  color: rgba(255,255,255,0.45);
+  color: #ffffff;
 }
 @media (max-width: 768px) {
   .page-hero { padding: 6.5rem 1.5rem 2rem; }
